@@ -1,6 +1,6 @@
-## How to submit POC (Step-by-step guides)
+## How to submit POC
 
-Coming soon
+(Step-by-step guides) Coming soon
 
 ## Tips for pull request
 
